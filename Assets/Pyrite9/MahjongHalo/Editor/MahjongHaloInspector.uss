@@ -1,0 +1,47 @@
+/* Pyrite9 Mahjong Halo — MahjongHalo 인스펙터 (디자인 'Assay'). 공통 규칙은 Kit 시트(Kit/Core/KitInspector.uss, 접두 or-)에 있고
+   이 시트는 그 뒤에 읽힌다(KitInspector.StyleSheetName). 여기엔 Mahjong Halo에만 있는 것과, Kit 값과 다른 Mahjong Halo 원래 값만 둔다.
+   바탕 #15171C · 글자 #E6E8EC · 라벨 #9AA0AD · 흐림 #7D8391 · 섹션 제목 #C9CDD5
+   테두리 #2E323C · 구분선 #23262E · 칸 바탕 #1C1F26 · 선택 바탕 #2A2618 · 금색 #E2CE74 · 바뀐 칸 테두리 #4A4226 */
+
+/* Mahjong Halo: 고르기 칸(처음 세트) */
+.mh-popup { flex-grow: 1; margin: 0; }
+.mh-popup .unity-base-popup-field__input, .mh-popup .unity-popup-field__input {
+    height: 24px;
+    background-color: #1C1F26;
+    border-width: 1px;
+    border-color: #2E323C;
+    border-radius: 3px;
+    color: #E6E8EC;
+}
+.mh-popup .unity-base-popup-field__input:hover { border-color: #7D8391; }
+/* 모으기 세부 조정 접기 */
+.mh-fine { margin-top: 2px; }
+/* 세부 묶음(D49) — 접혀 있어도 기본값이 아닌 칸 수를 금색으로 */
+.mh-fine__changed { font-size: 11px; color: #E2CE74; margin: 0 0 0 4px; padding: 0; }
+/* 내 손패(D49) — 패 그림 칸(아틀라스 한 칸)·고르기 판 */
+.mh-hand { flex-direction: row; flex-wrap: wrap; align-items: flex-end; margin: 2px 0 4px 0; }
+.mh-hand__gap { width: 8px; }
+.mh-tile { width: 20px; height: 27px; margin: 0 2px 2px 0; padding: 0; border-width: 1px; border-color: #2E323C; border-radius: 2px; background-color: #1C1F26; }
+.mh-tile:hover { border-color: #E2CE74; }
+.mh-tile--win { border-color: #4A4226; }
+.mh-tile--empty { border-color: #2E323C; background-color: #15171C; }
+.mh-tile:disabled { opacity: 0.3; }
+.mh-palette { flex-direction: column; margin: 2px 0 2px 0; }
+.mh-palette__row { flex-direction: row; flex-wrap: wrap; }
+/* D54 — 구역 제목 밑 한 줄(그 구역이 인게임에서 바꾸는 것) */
+.mh-caption { color: #9AA0AD; white-space: normal; padding: 0; margin: -2px 0 10px 0; }
+/* D54 — 소개 밑 안내: 상태 한 줄 · 빠른 시작 · 인게임 조작 · 씬 미리보기 */
+.mh-guide { flex-direction: column; margin-bottom: 4px; }
+.mh-status { flex-direction: column; margin: 0 0 10px 0; }
+.mh-status__ok { flex-direction: row; align-items: center; }
+.mh-status__icon { width: 14px; height: 14px; margin-right: 8px; flex-shrink: 0; }
+.mh-status__text { color: #C9CDD5; white-space: normal; padding: 0; margin: 0; flex-shrink: 1; }
+.mh-steps { flex-direction: column; margin-bottom: 8px; }
+.mh-step { flex-direction: row; align-items: flex-start; margin-bottom: 5px; }
+.mh-step__num { width: 16px; height: 16px; margin: 0 8px 0 0; padding: 0; flex-shrink: 0; font-size: 11px; -unity-text-align: middle-center;
+    border-width: 1px; border-radius: 8px; border-color: #2E323C; color: #9AA0AD; }
+.mh-step__num--done { background-color: #E2CE74; border-color: #E2CE74; color: #15171C; }
+.mh-step__num--todo { border-color: #FF8A4C; color: #FF8A4C; }
+.mh-step__text { flex-grow: 1; flex-shrink: 1; white-space: normal; color: #C9CDD5; padding: 0; margin: 0; }
+.mh-steps__notes { flex-direction: column; margin: 2px 0 0 24px; }
+.mh-ingame { margin-bottom: 6px; }

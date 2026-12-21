@@ -1,0 +1,21 @@
+{
+    "name": "Pyrite9.MahjongHalo.Editor",
+    "rootNamespace": "Pyrite9.Mahjong",
+    "references": [
+        "Pyrite9.MahjongHalo.Runtime",
+        "nadena.dev.ndmf",
+        "nadena.dev.ndmf.runtime",
+        "nadena.dev.modular-avatar.core"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

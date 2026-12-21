@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 596553d036664542be0b8e7245abca8f, type: 3}
+  m_Name: Mahjong Preset
+  m_EditorClassIdentifier: 
+  displayName: Mahjong
+  displayNameJapanese: "\u9EBB\u96C0"
+  displayNameKorean: "\uB9C8\uC791"
+  order: 0
+  mode: 1
+  count: 14
+  freeItems: []
+  sharedMesh: {fileID: 4413420416992193982, guid: 9e60f34f8f57e2a43b42db1712d46d9d,
+    type: 3}
+  sharedMaterials:
+  - {fileID: 2100000, guid: bbd94ecfbf30893429f08b0dfb3656cc, type: 2}
+  faceMode: 0
+  atlasFaceRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  atlasColumns: 6
+  atlasRows: 6
+  slotFaces: 00000000080000000900000011000000120000001a0000001b0000001c0000001d0000001e0000001f000000200000002100000000000000
+  faceSubmesh: 0
+  slotMaterials: []
+  faceSets:
+  - name: Thirteen Orphans
+    nameJapanese: "\u56FD\u58EB\u7121\u53CC\u5341\u4E09\u9762"
+    nameKorean: "\uAD6D\uC0AC\uBB34\uC30D 13\uBA74"
+    faces: 00000000080000000900000011000000120000001a0000001b0000001c0000001d0000001e0000001f000000200000002100000000000000
+    cycle: 00000000080000000900000011000000120000001a0000001b0000001c0000001d0000001e0000001f0000002000000021000000
+    groups: 0d000000
+  - name: Nine Gates
+    nameJapanese: "\u7D14\u6B63\u4E5D\u84EE\u5B9D\u71C8"
+    nameKorean: "\uAD6C\uB828\uBCF4\uB4F1 9\uBA74"
+    faces: 0000000000000000000000000100000002000000030000000400000005000000060000000700000008000000080000000800000000000000
+    cycle: 000000000100000002000000030000000400000005000000060000000700000008000000
+    groups: 03000000030000000300000004000000
+  - name: "Big Four Winds \xB7 Four Quads \xB7 Four Concealed"
+    nameJapanese: "\u5927\u56DB\u559C\u30FB\u56DB\u69D3\u5B50\u30FB\u56DB\u6697\u523B\u5358\u9A0E"
+    nameKorean: "\uB300\uC0AC\uD76C\xB7\uC0AC\uAE61\uCBD4\xB7\uC0AC\uC554\uAC01 \uB2E8\uAE30"
+    faces: 1b0000001b0000001b0000001b0000001c0000001c0000001c0000001c0000001d0000001d0000001d0000001d0000001e0000001e0000001e0000001e0000001f0000001f000000
+    cycle: 
+    groups: 0400000004000000040000000400000001000000
+  - name: Big Three Dragons
+    nameJapanese: "\u5927\u4E09\u5143"
+    nameKorean: "\uB300\uC0BC\uC6D0"
+    faces: 1f0000001f0000001f0000002000000020000000200000002100000021000000210000000000000001000000020000001100000011000000
+    cycle: 
+    groups: 0300000003000000030000000300000001000000
+  - name: All Honors
+    nameJapanese: "\u5B57\u4E00\u8272"
+    nameKorean: "\uC790\uC77C\uC0C9"
+    faces: 1b0000001b0000001c0000001c0000001d0000001d0000001e0000001e0000001f0000001f00000020000000200000002100000021000000
+    cycle: 
+    groups: 02000000020000000200000002000000020000000200000001000000
+  - name: All Green
+    nameJapanese: "\u7DD1\u4E00\u8272"
+    nameKorean: "\uB179\uC77C\uC0C9"
+    faces: 1300000014000000150000001300000014000000150000001700000017000000170000001900000019000000190000002000000020000000
+    cycle: 
+    groups: 0300000003000000030000000300000001000000
+  - name: All Terminals
+    nameJapanese: "\u6E05\u8001\u982D"
+    nameKorean: "\uCCAD\uB178\uB450"
+    faces: 0000000000000000000000000800000008000000080000000900000009000000090000001100000011000000110000001200000012000000
+    cycle: 
+    groups: 0300000003000000030000000300000001000000
+  faceSetMenuName: Yakuman
+  faceSetMenuNameJapanese: "\u5F79\u6E80"
+  faceSetMenuNameKorean: "\uC5ED\uB9CC"
+  cycleSlots:
+  - slot: 13
+    faces: 00000000080000000900000011000000120000001a0000001b0000001c0000001d0000001e0000001f0000002000000021000000
+    materials: []
+    items: []
+  itemSize: 0.075
+  gatherStyle: 0
+  gatherHeight: 1.2
+  gatherTilt: 60
+  gatherHold: 10
+  atlasBackCell: 35
+  backSample: {fileID: 2800000, guid: 943ee5a3839d4ff3b538416cbe958c01, type: 3}
+  backPatternSample: {fileID: 2800000, guid: 0667776ab8ff4757be3996eb20f54f11, type: 3}
+  fxSparkTexture: {fileID: 2800000, guid: 997c5bee036d4a22ab35695113d12ffc, type: 3}
